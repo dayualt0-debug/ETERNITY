@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ETERNITY — Création visuelle</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #ff7a00, #c40000);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+    }
+    h1 {
+      font-size: 3rem;
+      letter-spacing: 4px;
+    }
+    .card {
+      background: rgba(0,0,0,0.35);
+      margin: 30px auto;
+      padding: 30px;
+      max-width: 500px;
+      border-radius: 16px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 28px;
+      background: white;
+      color: black;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      font-size: 0.8rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>  <header>
+    <h1>ETERNITY</h1>
+    <p>Identité visuelle • Création originale</p>
+  </header>  <div class="card">
+    <h2>À propos</h2>
+    <p>
+      ETERNITY est un projet créatif basé sur une identité visuelle forte.
+      Le design est original et peut être utilisé pour des projets, réseaux ou marques.
+    </p>
+  </div>  <div class="card">
+    <h2>Ce qui est proposé</h2>
+    <p>
+      ✔ Logo original<br>
+      ✔ Utilisation personnelle ou commerciale<br>
+      ✖ Aucun produit physique
+    </p>
+  </div>  <div class="card">
+    <h2>Contact</h2>
+    <p>
+      Intéressé par le design ?<br>
+      Contact uniquement par message.
+    </p>
+    <a class="btn" href="#">Me contacter</a>
+  </div>  <footer>
+    © NOA — ETERNITY
+  </footer></body>
+</html>
